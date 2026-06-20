@@ -1,0 +1,6 @@
+{
+  "name": "Đấu Trường Hoá Học",
+  "description": "Ứng dụng trò chơi học tập môn Hoá học lớp 10 - Bài 1: Thành phần nguyên tử với âm thanh, thời gian và giao diện trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
