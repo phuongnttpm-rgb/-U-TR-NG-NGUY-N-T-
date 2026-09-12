@@ -26,7 +26,7 @@ export default function QuizScreen({
 }: QuizScreenProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAnsweringMode, setIsAnsweringMode] = useState(false);
-  const [timeLeft, setTimeLeft] = useState(10);
+  const [timeLeft, setTimeLeft] = useState(50);
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [isTimedOut, setIsTimedOut] = useState(false);
@@ -43,7 +43,7 @@ export default function QuizScreen({
   useEffect(() => {
     // Reset state for a new question
     setIsAnsweringMode(false);
-    setTimeLeft(10);
+    setTimeLeft(50);
     setSelectedAnswer(null);
     setIsTimedOut(false);
     setShowHint(false);
@@ -58,7 +58,7 @@ export default function QuizScreen({
 
   const startCountdown = () => {
     setIsAnsweringMode(true);
-    setTimeLeft(10);
+    setTimeLeft(50);
     if (soundEnabled) {
       soundEffects.playTick();
     }
@@ -132,7 +132,7 @@ export default function QuizScreen({
 
   // UI styling depending on state
   const getProgressPercent = () => {
-    return (timeLeft / 10) * 100;
+    return (timeLeft / 50) * 100;
   };
 
   const getOptionClass = (idx: number) => {
